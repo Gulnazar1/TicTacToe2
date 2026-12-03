@@ -8,8 +8,6 @@
   --muted: #a8b6cc;
   --blue: #62a5ff;
   --gold: #ffd166;
-  --warning-bg: #382c16;
-  --warning-line: #8e6b25;
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -39,7 +37,6 @@ a:hover { color: #a8ceff; }
 h1, h2, h3 { line-height: 1.2; letter-spacing: -.025em; }
 h1 { margin: 0; font-size: clamp(2.1rem, 6vw, 3.45rem); }
 .lead { max-width: 620px; color: var(--muted); font-size: 1.12rem; }
-.draft-banner { border: 1px solid var(--warning-line); border-radius: 14px; padding: 14px 16px; background: var(--warning-bg); color: #ffe6a6; }
 .language-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
 .language-card { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 14px; padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--text); text-decoration: none; transition: transform .18s ease, border-color .18s ease, background .18s ease; }
 .language-card:hover { transform: translateY(-2px); border-color: var(--blue); background: var(--surface-raised); color: var(--text); }
@@ -58,7 +55,6 @@ footer { margin-top: 32px; color: var(--muted); font-size: .92rem; }
 .policy-title { margin: 26px 0 8px; font-size: clamp(2rem, 5vw, 3rem); }
 .updated { color: var(--muted); font-size: .9rem; }
 .content { padding-block: 25px 70px; }
-.content .draft-banner { margin: 0 0 24px; }
 .content h2 { margin: 38px 0 12px; font-size: 1.35rem; }
 .content h3 { margin: 22px 0 8px; font-size: 1.05rem; }
 .content p, .content li { color: #d2dced; }
