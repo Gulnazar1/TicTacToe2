@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Draft privacy policy for XO Arena by StartUpApps.">
+  <title>Privacy Policy — XO Arena</title>
+  <link rel="stylesheet" href="../assets/privacy.css">
+</head>
+<body>
+  <header class="policy-header">
+    <div class="shell">
+      <div class="topline">
+        <a class="mini-brand" href="../../">XO ARENA</a>
+        <nav class="lang-switch" aria-label="Language">
+          <a href="./" aria-current="page">English</a>
+          <a href="../ru/">Русский</a>
+        </nav>
+      </div>
+      <p class="eyebrow">StartUpApps</p>
+      <h1 class="policy-title">Privacy Policy</h1>
+      <p class="updated">XO Arena · Last updated: December 3, 2026</p>
+    </div>
+  </header>
+  <main class="shell content">
+    <div class="draft-banner"><strong>Draft for review — not ready to publish.</strong> Some advertising and analytics settings must be verified before this text can be treated as the final policy. See <code>PRIVACY_POLICY_REVIEW.md</code> in the project.</div>
+
+    <p>This draft describes the information that may be handled when you use XO Arena, a Tic Tac Toe game by StartUpApps. It is based on the application code, its packaged SDKs, and the providers’ published documentation. It does not claim that every integrated SDK collects every data type listed below.</p>
+
+    <h2>1. Who is responsible</h2>
+    <p><strong>Developer:</strong> StartUpApps<br><strong>Application:</strong> XO Arena<br><strong>Privacy contact:</strong> <a href="mailto:sodikovgulnazar@gmail.com">sodikovgulnazar@gmail.com</a></p>
+
+    <h2>2. Information stored by the game</h2>
+    <p>The game stores gameplay and preference information on your device to provide its features. This can include coin balance, XP and level progression, game statistics, owned or equipped items, theme and language preferences, sound and vibration settings, and ad-pacing or reward-protection records. The reviewed application code uses app-private local preferences for these values and does not show account creation or a first-party gameplay account server.</p>
+    <p>Android backup is enabled in the application configuration. Depending on your device, account, and backup settings, eligible app data may be included in Android backup and may later be restored. Clearing app data or uninstalling the app removes local data, but a backup may restore eligible data.</p>
+
+    <h2>3. Advertising and mediation</h2>
+    <p>XO Arena integrates Unity LevelPlay mediation, with Unity Ads and Yandex Ads adapters in the Android project. LevelPlay may request ads from the advertising networks enabled for this app in the provider dashboards. The exact active networks and their account settings are not established by the app source alone.</p>
+    <p>Depending on the network, region, consent state, and dashboard configuration, ad providers may process information such as advertising or device identifiers, app and device technical information (for example, OS version, app version, or device model), ad requests and delivery, interactions within an ad, approximate location, and diagnostics. These categories describe documented SDK capabilities; they are not a statement that every provider collects all of them in every session.</p>
+    <p>Advertising providers may use applicable data to deliver ads, measure ad performance, prevent fraud, and support their services. Rewarded ads are initiated by the player, and in-game rewards are tied to the ad reward callback. The app also uses banners and interstitial ads. Current partner configurations and data-sharing arrangements require confirmation in the advertising dashboards.</p>
+
+    <div class="provider">
+      <h3>Unity Ads</h3>
+      <p>Unity’s published Google Play disclosure lists potential categories including approximate location, identifiers, app usage and ad interactions, and diagnostics. The disclosure also describes sharing for ad delivery, measurement, app functionality, and fraud prevention. Which of these apply depends on the configured SDK and mediation setup. See <a href="https://docs.unity.com/en-us/grow/ads/privacy/google-data-safety">Unity Ads’ Data Safety information</a>.</p>
+    </div>
+    <div class="provider">
+      <h3>Yandex Ads</h3>
+      <p>Yandex’s Mobile Ads documentation describes device or other identifiers as a possible data category subject to SDK settings and permissions. The app’s merged Android manifest includes Yandex Ads components. See <a href="https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android">Yandex’s Android Data Safety information</a>.</p>
+    </div>
+    <div class="provider">
+      <h3>AppMetrica</h3>
+      <p>AppMetrica service components appear in the merged Android manifest, apparently through a transitive SDK dependency. The reviewed app source does not directly initialize AppMetrica or send AppMetrica events. Whether AppMetrica analytics is active or receives data has not been confirmed. If it is enabled, its handling must be described using the applicable <a href="https://appmetrica.yandex.com/docs/en/new-users/data-security">AppMetrica data disclosure</a>.</p>
+    </div>
+
+    <h2>4. Analytics</h2>
+    <p>The Android project includes Firebase Analytics. The reviewed app source contains no explicit custom Firebase Analytics event calls, and the merged manifest contains Firebase’s initialization provider. Firebase Analytics can automatically collect certain app usage events and technical information when collection is enabled. The current Firebase project settings, collection state, linked advertising services, and retention choices have not been verified. See <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase’s Android Data Safety disclosure</a>.</p>
+
+    <h2>5. Permissions and device controls</h2>
+    <p>The app declares internet access, the Android advertising ID permission, network-state access through the merged manifest, and vibration. The app manifest does not request precise or approximate location permission. This does not establish that an advertising provider cannot infer approximate location through other technical signals.</p>
+    <p>Android and provider settings may offer controls for advertising identifiers or personalized ads. The consent-management flow and the exact choices available in each region have not yet been verified. This policy is not itself a consent prompt.</p>
+
+    <h2>6. Sharing with service providers</h2>
+    <p>Advertising requests are handled by LevelPlay and, depending on the configured mediation setup, advertising network partners. Firebase Analytics data, if collection is enabled, is handled by Google. AppMetrica processing is not confirmed. These providers process information under their own terms and privacy practices. The exact active partners and any additional sharing settings must be confirmed before publication.</p>
+
+    <h2>7. Retention, deletion, and security</h2>
+    <p>Game preferences and progress remain in local app storage until app data is cleared or the app is uninstalled, subject to Android backup and restore settings. Advertising and analytics providers apply their own retention and deletion rules; the active account-level settings and retention periods have not been verified.</p>
+    <p>You can contact us at <a href="mailto:sodikovgulnazar@gmail.com">sodikovgulnazar@gmail.com</a> with privacy questions or a request concerning data associated with the app. Some information is controlled by third-party providers and may need to be requested from them under their published processes. Security measures and deletion capabilities also vary by provider; this draft makes no blanket guarantee about a provider’s practices.</p>
+
+    <h2>8. Children and audience settings</h2>
+    <p>The app’s target age group and child-directed status must be confirmed against its store listing and Play Console settings. If the app is directed to children or families, additional ad, consent, and data-handling requirements may apply. This draft does not assert that the app is child-directed or that child-specific SDK settings are enabled.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>We may update this policy when the app, SDK integrations, or legal requirements change. The published version should include its effective date and a working public URL.</p>
+
+    <section class="contact-card">
+      <h2>Contact</h2>
+      <p>StartUpApps<br>XO Arena<br><a href="mailto:sodikovgulnazar@gmail.com">sodikovgulnazar@gmail.com</a></p>
+    </section>
+    <p class="page-footer">This is a review draft. Do not submit this page as the final Google Play Privacy Policy until the open questions have been answered and the published URL is confirmed.</p>
+  </main>
+</body>
+</html>
